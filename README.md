@@ -22,7 +22,27 @@ Sales Data: This dataset serves as the primary source for evaluating sales reven
 
  ### Data Cleaning\Preparation
 
- 1. 
+1. Column profiling and data inspection.
+2. Removal of irrelevant columns.
+3. Data consistency checks.
+4. Text trimming and white space removal.
+5. Column header verification.
+6. Standardization of city and country names.
+7. Data type verification and correction.
+
+ ###  Exploratory Data analysis
+
+ EDA involved exploring the data to answer key questions, susch as;
+
+ - What is the overall sales performance of the business?
+ - How has revenue changed over the years, and what trends can be identified?
+ - Which products brands generate the highest and lowest profit?
+ - Which product colors have the highest purchase quantities?
+ - Which customer income  level contribute the most to the business's overall profit ?
+
+  ### Data Analysis
+
+  
 
   
 
