@@ -42,6 +42,20 @@ Sales Data: This dataset serves as the primary source for evaluating sales reven
 
   ### Data Analysis
 
+  Data analysis was carried out using Microsoft power BI to evaluate the data, The analysis involved;
+
+1. DAX Measures - Created measures to calculate key business matrics, including Total Revenue, Total COGS, Total Proft, TOtal order and Customers.
+2. Sales Performance Analysis - Examined revenue trends across different years to understand changes in business pweformance.
+3. Product Profitability Analysis - Analysed profit across product brands to identify the most and least profitable brands.
+4. Customer purchasing Analysis - Examined purchasing quantities across product colors and analysed profit contribution across different customer income levels.
+5. Customer Activity Analysis - Evaluated monthly customer activity to identify periods of high and low customer engagement.
+
+   
+### Results/Findings
+
+
+
+
   
 
   
