@@ -20,6 +20,8 @@ This project focuses on analysing retail sales data using Microsoft Power BI to 
 
 The project seeks to transform raw sales data in meaningful insight that can help business understand their performance, identify profitable products, recognise customer trends, and make informed, data driven decisions.  
 
+<img width="892" height="502" alt="Screenshot 2026-11-09 195858" src="https://github.com/user-attachments/assets/865ad09c-b92b-493e-a057-116385c90f24" />
+
 ### Data Sources
 
 Products Data: This datasets contains product level information and provide details for examining product distribution, brand performance, and purchasing patterns across different product categories and colours.
